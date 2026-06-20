@@ -1,0 +1,114 @@
+{
+  "users": [
+    {
+      "username": "dp",
+      "passwordHash": "$2b$10$uY4W3lP1c4DrrTT9B3QWl.ANpWAiWme9IynlsmkQIHB1p4hd0.6IK"
+    },
+    {
+      "username": "sahi",
+      "passwordHash": "$2b$10$tQx5vebIZgYNoC/zt90unuQ2JVNHEEEE4p5bEZVVJHzqZHw3zEIAC"
+    },
+    {
+      "username": "ashi",
+      "passwordHash": "$2b$10$AvobnQY1eM2F5mY.do2v4eiCs0q9/cK9KyjV62TPg3l2/Hoi34Qa."
+    },
+    {
+      "username": "test",
+      "passwordHash": "$2b$10$MaAMYjUJsa9avZZqril1WOfUWf/lxIifF9SFhN1jK.TbX62exTCwC"
+    },
+    {
+      "username": "a1",
+      "passwordHash": "$2b$10$.fXcEDlNizoXJPn290.Vzubw6wc6hjxY.k7OFvkMiA/UHlrgiGXcS"
+    },
+    {
+      "username": "abc",
+      "passwordHash": "$2b$10$plxu1qFRmChku38DBi8NfuoADapA/l5hRNOXqoINC3yLd8tRsDLrW"
+    }
+  ],
+  "publicMessages": [
+    {
+      "id": "1774592501025",
+      "text": "hi",
+      "username": "a1",
+      "timestamp": "2026-03-27T06:21:41.025Z",
+      "attachment": null
+    },
+    {
+      "id": "1774592528760",
+      "text": "",
+      "username": "dp",
+      "timestamp": "2026-03-27T06:22:08.760Z",
+      "attachment": {
+        "url": "/uploads/2761bb4e-d8d5-47e6-abaa-4a300b9494c6.png",
+        "filename": "background.png",
+        "mimetype": "image/png",
+        "size": 280427
+      }
+    },
+    {
+      "id": "1781623645737",
+      "text": "",
+      "username": "abc",
+      "timestamp": "2026-06-16T15:27:25.737Z",
+      "attachment": {
+        "url": "/uploads/38aed39d-ceef-4af0-921b-810308b1c5c5.jpg",
+        "filename": "1000085150.jpg",
+        "mimetype": "image/jpeg",
+        "size": 125277
+      }
+    },
+    {
+      "id": "1781623651236",
+      "text": "hi",
+      "username": "abc",
+      "timestamp": "2026-06-16T15:27:31.236Z",
+      "attachment": null
+    }
+  ],
+  "directMessages": {
+    "abc:dp": [
+      {
+        "id": "1781623668998",
+        "text": "hi",
+        "username": "abc",
+        "to": "dp",
+        "timestamp": "2026-06-16T15:27:48.998Z",
+        "attachment": null
+      }
+    ]
+  },
+  "groups": [
+    {
+      "id": "g_1774572857915",
+      "name": "group",
+      "createdBy": "senthil ",
+      "members": [
+        "senthil "
+      ]
+    },
+    {
+      "id": "g_1781623689068",
+      "name": "chat",
+      "createdBy": "abc",
+      "members": [
+        "abc",
+        "dp",
+        "sahi",
+        "ashi"
+      ]
+    }
+  ],
+  "groupMessages": {
+    "g_1774572857915": [],
+    "g_1781623689068": [
+      {
+        "id": "1781623694239",
+        "text": "hi",
+        "username": "abc",
+        "groupId": "g_1781623689068",
+        "timestamp": "2026-06-16T15:28:14.239Z",
+        "attachment": null
+      }
+    ]
+  }
+}
